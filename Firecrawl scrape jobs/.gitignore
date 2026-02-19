@@ -1,0 +1,27 @@
+# Secrets — never commit these
+.env
+credentials.json
+token.json
+
+# Temporary processing files — regenerated as needed
+.tmp/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+# Claude / Anthropic
+anthropic
+
+# Environment variables
+python-dotenv
+
+# HTTP & scraping
+requests
+beautifulsoup4
+firecrawl-py
+
+# Data & Excel export
+pandas
+openpyxl
+
+# Google Workspace (Sheets, Slides, Drive)
+google-auth
+google-auth-oauthlib
+google-api-python-client
